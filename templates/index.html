@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Yield Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f6f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #286b3b;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 22px;
+            background: #286b3b;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1d512c;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-radius: 6px;
+            text-align: center;
+            color: #1d512c;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Crop Yield Prediction</h1>
+        <p>Enter the agricultural details to predict crop yield.</p>
+
+        <form method="POST">
+
+            <label>State</label>
+            <input type="text" name="state" placeholder="Example: TAMIL NADU" required>
+
+            <label>District</label>
+            <input type="text" name="district" placeholder="Enter district" required>
+
+            <label>Crop</label>
+            <input type="text" name="crop" placeholder="Example: Rice" required>
+
+            <label>Year</label>
+            <input type="number" name="year" min="2009" max="2012" required>
+
+            <label>Season</label>
+            <select name="season" required>
+                <option value="">Select season</option>
+                <option value="Kharif">Kharif</option>
+                <option value="Rabi">Rabi</option>
+                <option value="Whole Year">Whole Year</option>
+                <option value="Summer">Summer</option>
+                <option value="Winter">Winter</option>
+                <option value="Autumn">Autumn</option>
+            </select>
+
+            <label>Area</label>
+            <input type="number" name="area" step="any" min="0.01" placeholder="Enter cultivated area" required>
+
+            <button type="submit">Predict Yield</button>
+        </form>
+
+        
+{% if prediction is not none %}
+    <div class="result">
+        <h3>Predicted Crop Yield</h3>
+        <h2>{{ prediction }}</h2>
+        <p>Yield in dataset units</p>
+
+        <hr>
+
+        <h3>Predicted Yield Category</h3>
+        <h2>{{ yield_category }}</h2>
+    </div>
+{% endif %}
+
+</body>
+</html>
