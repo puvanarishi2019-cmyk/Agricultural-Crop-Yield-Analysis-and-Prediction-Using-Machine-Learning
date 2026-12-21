@@ -1,0 +1,26 @@
+
+Unique values in state:
+33
+
+Unique values in district:
+646
+
+Unique values in crop:
+50
+
+Unique values in year:
+15
+
+Unique values in season:
+6
+
+
+Season Distribution:
+season
+Kharif        70030
+Rabi          47821
+Whole year    39649
+Summer         9049
+Winter         3670
+Autumn         2847
+Name: count, dtype: int64

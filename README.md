@@ -1,4 +1,4 @@
-# 🌾 Crop Yield Prediction Using Machine Learning
+# 🌾 # Agricultural Crop Yield Analysis and Prediction Using Machine Learning
 
 ## 📌 Project Overview
 
@@ -349,6 +349,39 @@ Enter the agricultural details to obtain crop yield predictions.
 - Improve prediction performance through feature engineering and hyperparameter tuning.
 - Develop a more interactive and user-friendly dashboard.
 - Evaluate the models on more recent agricultural datasets.
+## 📊 Extended Exploratory Data Analysis (EDA)
+
+An additional detailed EDA was performed to explore agricultural patterns and relationships in the cleaned dataset.
+
+### Statistical Analysis
+- Descriptive statistical summaries.
+- Missing value and duplicate checks.
+- Categorical data analysis.
+- Crop, state, season and year distributions.
+
+### Data Visualizations
+
+Seven visualizations were generated:
+
+1. Crop-wise Median Yield
+2. Season-wise Median Yield
+3. Year-wise Median Yield Trend
+4. Yield Distribution
+5. Correlation Heatmap
+6. State-wise Median Yield
+7. Log-Transformed Yield Distribution
+
+### Key Findings
+
+- Sugarcane recorded the highest median yield among the top ten crops.
+- Whole year crops showed the highest median yield among seasons.
+- Production and yield showed a moderate positive correlation (0.52).
+- Yield distribution was highly positively skewed.
+- Median yield remained relatively stable across most years.
+
+### Detailed EDA Report
+
+For the complete analysis, visualizations and interpretations, see [EDA_Report.md](EDA_Report.md).
 
 ## 👩‍💻 Author
 
