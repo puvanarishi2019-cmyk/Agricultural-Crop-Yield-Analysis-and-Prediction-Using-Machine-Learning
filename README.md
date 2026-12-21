@@ -1,4 +1,4 @@
-# 🌾 # Agricultural Crop Yield Analysis and Prediction Using Machine Learning
+# 🌾  Agricultural Crop Yield Analysis and Prediction Using Machine Learning
 
 ## 📌 Project Overview
 
